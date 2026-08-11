@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dino Jump Deluxe</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<div class="game">
+<img src="./images/bg.png" class="background">
+<img src="./images/povr.png" class="ground">
+
+<div class="hud">
+  <div class="score-card"><span>Очки</span><strong id="score">0</strong></div>
+  <div class="score-card"><span>Рекорд</span><strong id="best">0</strong></div>
+  <button class="shop-btn" id="shopBtn">Магазин</button>
+</div>
+
+<img src="./images/dino.png" class="player" id="dino">
+<div id="obstacles"></div>
+
+<div class="overlay" id="menu"><div class="panel"><h1>DINO JUMP</h1><p>Новая Deluxe версия</p><button id="playBtn">Играть</button></div></div>
+
+<div class="overlay hidden" id="shop"><div class="panel"><h2>Магазин одежды</h2>
+<div class="skins"><button class="skin" data-color="0">🟢 Стандарт</button><button class="skin" data-color="120">🔵 Синий</button><button class="skin" data-color="260">🟣 Фиолетовый</button></div>
+<p class="donate">⭐ Донат-магазин (демо интерфейс)</p><button id="closeShop">Закрыть</button></div></div>
+
+<div class="overlay hidden" id="gameOver"><div class="panel"><h2>Игра окончена</h2><p>Очки: <span id="finalScore">0</span></p><button id="retryBtn">Сыграть снова</button><button id="menuBtn">Меню</button></div></div>
+</div>
+<script src="./scripts.js"></script>
+</body></html>
